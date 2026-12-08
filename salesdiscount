@@ -1,0 +1,15 @@
+customername=(str(input("enter your name")))
+print("enter price of three items")
+p1=(int(input("enter price of one item")))
+p2=(int(input("enter price of one item")))
+p3=(int(input("enter price of one item")))
+subtotal=p1+p2+p3
+if(subtotal>500):
+    discount=subtotal*0.10
+    total=subtotal-discount
+else:
+    print("no discount")
+print("name",customername)
+print("subtotal",subtotal)
+print("discount",discount)
+print("total",total)
